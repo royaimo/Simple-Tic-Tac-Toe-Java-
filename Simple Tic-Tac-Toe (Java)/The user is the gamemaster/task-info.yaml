@@ -1,0 +1,7 @@
+type: edu
+files:
+  - name: src/tictactoe/Main.java
+    visible: true
+  - name: test/TicTacToeTest.java
+    visible: false
+feedback_link: https://hyperskill.org/projects/48/stages/256/implement#comment

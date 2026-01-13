@@ -1,0 +1,899 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="TicTacToeTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-01-12T17:21:16" hostname="ROY" time="0.369">
+  <properties/>
+  <testcase name="start" classname="TicTacToeTest" time="0.369"/>
+  <system-out><![CDATA[?[1;31m
+Start test 1?[0m
+---------
+| ? ? ? |
+| ? ? ? |
+| ? ? ? |
+---------
+Ingrese coordenadas: 
+> 4 1
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 1 3
+---------
+|     X |
+|       |
+|       |
+---------
+Ingrese coordenadas: 
+> 3 2
+---------
+|     X |
+|       |
+|   O   |
+---------
+Ingrese coordenadas: 
+> 1 2
+---------
+|   X X |
+|       |
+|   O   |
+---------
+Ingrese coordenadas: 
+> 4 1
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 4 2
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 2 1
+---------
+|   X X |
+| O     |
+|   O   |
+---------
+Ingrese coordenadas: 
+> 3 1
+---------
+|   X X |
+| O     |
+| X O   |
+---------
+Ingrese coordenadas: 
+> 3 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 3 2
+This cell is occupied! Choose another one!
+---------
+|   X X |
+| O     |
+| X O   |
+---------
+Ingrese coordenadas: 
+> 1 1
+---------
+| O X X |
+| O     |
+| X O   |
+---------
+Ingrese coordenadas: 
+> 1 2
+This cell is occupied! Choose another one!
+---------
+| O X X |
+| O     |
+| X O   |
+---------
+Ingrese coordenadas: 
+> 1 3
+This cell is occupied! Choose another one!
+---------
+| O X X |
+| O     |
+| X O   |
+---------
+Ingrese coordenadas: 
+> 2 1
+This cell is occupied! Choose another one!
+---------
+| O X X |
+| O     |
+| X O   |
+---------
+Ingrese coordenadas: 
+> 2 2
+---------
+| O X X |
+| O X   |
+| X O   |
+---------
+X wins
+?[1;31m
+Start test 2?[0m
+---------
+| ? ? ? |
+| ? ? ? |
+| ? ? ? |
+---------
+Ingrese coordenadas: 
+> 4 1
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 4 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 2 3
+---------
+|       |
+|     X |
+|       |
+---------
+Ingrese coordenadas: 
+> 2 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 1 1
+---------
+| O     |
+|     X |
+|       |
+---------
+Ingrese coordenadas: 
+> 4 1
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 2 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 2 3
+This cell is occupied! Choose another one!
+---------
+| O     |
+|     X |
+|       |
+---------
+Ingrese coordenadas: 
+> 1 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 4 1
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 1 2
+---------
+| O X   |
+|     X |
+|       |
+---------
+Ingrese coordenadas: 
+> 1 2
+This cell is occupied! Choose another one!
+---------
+| O X   |
+|     X |
+|       |
+---------
+Ingrese coordenadas: 
+> 1 3
+---------
+| O X O |
+|     X |
+|       |
+---------
+Ingrese coordenadas: 
+> 2 1
+---------
+| O X O |
+| X   X |
+|       |
+---------
+Ingrese coordenadas: 
+> 2 2
+---------
+| O X O |
+| X O X |
+|       |
+---------
+Ingrese coordenadas: 
+> 2 3
+This cell is occupied! Choose another one!
+---------
+| O X O |
+| X O X |
+|       |
+---------
+Ingrese coordenadas: 
+> 3 1
+---------
+| O X O |
+| X O X |
+| X     |
+---------
+Ingrese coordenadas: 
+> 3 2
+---------
+| O X O |
+| X O X |
+| X O   |
+---------
+Ingrese coordenadas: 
+> 3 3
+---------
+| O X O |
+| X O X |
+| X O X |
+---------
+Draw
+?[1;31m
+Start test 3?[0m
+---------
+| ? ? ? |
+| ? ? ? |
+| ? ? ? |
+---------
+Ingrese coordenadas: 
+> 1 1
+---------
+| X     |
+|       |
+|       |
+---------
+Ingrese coordenadas: 
+> 1 2
+---------
+| X O   |
+|       |
+|       |
+---------
+Ingrese coordenadas: 
+> 4 2
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 4 1
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 2 2
+---------
+| X O   |
+|   X   |
+|       |
+---------
+Ingrese coordenadas: 
+> 3 1
+---------
+| X O   |
+|   X   |
+| O     |
+---------
+Ingrese coordenadas: 
+> 2 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 3 3
+---------
+| X O   |
+|   X   |
+| O   X |
+---------
+X wins
+?[1;31m
+Start test 4?[0m
+---------
+| ? ? ? |
+| ? ? ? |
+| ? ? ? |
+---------
+Ingrese coordenadas: 
+> 4 3
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 4 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 4 2
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 2 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 1 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 3 1
+---------
+|       |
+|       |
+| X     |
+---------
+Ingrese coordenadas: 
+> 2 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 4 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 1 1
+---------
+| O     |
+|       |
+| X     |
+---------
+Ingrese coordenadas: 
+> 1 1
+This cell is occupied! Choose another one!
+---------
+| O     |
+|       |
+| X     |
+---------
+Ingrese coordenadas: 
+> 4 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 2 1
+---------
+| O     |
+| X     |
+| X     |
+---------
+Ingrese coordenadas: 
+> 2 2
+---------
+| O     |
+| X O   |
+| X     |
+---------
+Ingrese coordenadas: 
+> 2 3
+---------
+| O     |
+| X O X |
+| X     |
+---------
+Ingrese coordenadas: 
+> 3 1
+This cell is occupied! Choose another one!
+---------
+| O     |
+| X O X |
+| X     |
+---------
+Ingrese coordenadas: 
+> 3 2
+---------
+| O     |
+| X O X |
+| X O   |
+---------
+Ingrese coordenadas: 
+> 3 3
+---------
+| O     |
+| X O X |
+| X O X |
+---------
+Ingrese coordenadas: 
+> 1 1
+This cell is occupied! Choose another one!
+---------
+| O     |
+| X O X |
+| X O X |
+---------
+Ingrese coordenadas: 
+> 1 2
+---------
+| O O   |
+| X O X |
+| X O X |
+---------
+O wins
+?[1;31m
+Start test 5?[0m
+---------
+| ? ? ? |
+| ? ? ? |
+| ? ? ? |
+---------
+Ingrese coordenadas: 
+> 3 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 1 2
+---------
+|   X   |
+|       |
+|       |
+---------
+Ingrese coordenadas: 
+> 4 1
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 2 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 1 2
+This cell is occupied! Choose another one!
+---------
+|   X   |
+|       |
+|       |
+---------
+Ingrese coordenadas: 
+> 3 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 3 1
+---------
+|   X   |
+|       |
+| O     |
+---------
+Ingrese coordenadas: 
+> 1 3
+---------
+|   X X |
+|       |
+| O     |
+---------
+Ingrese coordenadas: 
+> 3 1
+This cell is occupied! Choose another one!
+---------
+|   X X |
+|       |
+| O     |
+---------
+Ingrese coordenadas: 
+> 1 1
+---------
+| O X X |
+|       |
+| O     |
+---------
+Ingrese coordenadas: 
+> 2 2
+---------
+| O X X |
+|   X   |
+| O     |
+---------
+Ingrese coordenadas: 
+> 2 3
+---------
+| O X X |
+|   X O |
+| O     |
+---------
+Ingrese coordenadas: 
+> 3 1
+This cell is occupied! Choose another one!
+---------
+| O X X |
+|   X O |
+| O     |
+---------
+Ingrese coordenadas: 
+> 3 2
+---------
+| O X X |
+|   X O |
+| O X   |
+---------
+X wins
+?[1;31m
+Start test 6?[0m
+---------
+| ? ? ? |
+| ? ? ? |
+| ? ? ? |
+---------
+Ingrese coordenadas: 
+> 4 5
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 4 3
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 2 2
+---------
+|       |
+|   X   |
+|       |
+---------
+Ingrese coordenadas: 
+> 4 2
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 4 2
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 3 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 2 2
+This cell is occupied! Choose another one!
+---------
+|       |
+|   X   |
+|       |
+---------
+Ingrese coordenadas: 
+> 1 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 1 2
+---------
+|   O   |
+|   X   |
+|       |
+---------
+Ingrese coordenadas: 
+> 1 2
+This cell is occupied! Choose another one!
+---------
+|   O   |
+|   X   |
+|       |
+---------
+Ingrese coordenadas: 
+> 3 1
+---------
+|   O   |
+|   X   |
+| X     |
+---------
+Ingrese coordenadas: 
+> 2 3
+---------
+|   O   |
+|   X O |
+| X     |
+---------
+Ingrese coordenadas: 
+> 3 1
+This cell is occupied! Choose another one!
+---------
+|   O   |
+|   X O |
+| X     |
+---------
+Ingrese coordenadas: 
+> 3 2
+---------
+|   O   |
+|   X O |
+| X X   |
+---------
+Ingrese coordenadas: 
+> 3 3
+---------
+|   O   |
+|   X O |
+| X X O |
+---------
+Ingrese coordenadas: 
+> 1 1
+---------
+| X O   |
+|   X O |
+| X X O |
+---------
+Ingrese coordenadas: 
+> 1 2
+This cell is occupied! Choose another one!
+---------
+| X O   |
+|   X O |
+| X X O |
+---------
+Ingrese coordenadas: 
+> 1 3
+---------
+| X O O |
+|   X O |
+| X X O |
+---------
+O wins
+?[1;31m
+Start test 7?[0m
+---------
+| ? ? ? |
+| ? ? ? |
+| ? ? ? |
+---------
+Ingrese coordenadas: 
+> 3 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 1 3
+---------
+|     X |
+|       |
+|       |
+---------
+Ingrese coordenadas: 
+> 3 2
+---------
+|     X |
+|       |
+|   O   |
+---------
+Ingrese coordenadas: 
+> 4 3
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 3 3
+---------
+|     X |
+|       |
+|   O X |
+---------
+Ingrese coordenadas: 
+> 2 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 4 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 3 1
+---------
+|     X |
+|       |
+| O O X |
+---------
+Ingrese coordenadas: 
+> 4 3
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 2 2
+---------
+|     X |
+|   X   |
+| O O X |
+---------
+Ingrese coordenadas: 
+> 3 1
+This cell is occupied! Choose another one!
+---------
+|     X |
+|   X   |
+| O O X |
+---------
+Ingrese coordenadas: 
+> 3 2
+This cell is occupied! Choose another one!
+---------
+|     X |
+|   X   |
+| O O X |
+---------
+Ingrese coordenadas: 
+> 3 3
+This cell is occupied! Choose another one!
+---------
+|     X |
+|   X   |
+| O O X |
+---------
+Ingrese coordenadas: 
+> 1 1
+---------
+| O   X |
+|   X   |
+| O O X |
+---------
+Ingrese coordenadas: 
+> 1 2
+---------
+| O X X |
+|   X   |
+| O O X |
+---------
+Ingrese coordenadas: 
+> 1 3
+This cell is occupied! Choose another one!
+---------
+| O X X |
+|   X   |
+| O O X |
+---------
+Ingrese coordenadas: 
+> 2 1
+---------
+| O X X |
+| O X   |
+| O O X |
+---------
+O wins
+?[1;31m
+Start test 8?[0m
+---------
+| ? ? ? |
+| ? ? ? |
+| ? ? ? |
+---------
+Ingrese coordenadas: 
+> 4 7
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 3 2
+---------
+|       |
+|       |
+|   X   |
+---------
+Ingrese coordenadas: 
+> 1 1
+---------
+| O     |
+|       |
+|   X   |
+---------
+Ingrese coordenadas: 
+> 2 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 4 1
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 2 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 4 3
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 4 3
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 4 1
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 2 1
+---------
+| O     |
+| X     |
+|   X   |
+---------
+Ingrese coordenadas: 
+> 1 1
+This cell is occupied! Choose another one!
+---------
+| O     |
+| X     |
+|   X   |
+---------
+Ingrese coordenadas: 
+> 3 2
+This cell is occupied! Choose another one!
+---------
+| O     |
+| X     |
+|   X   |
+---------
+Ingrese coordenadas: 
+> 3 3
+---------
+| O     |
+| X     |
+|   X O |
+---------
+Ingrese coordenadas: 
+> 1 1
+This cell is occupied! Choose another one!
+---------
+| O     |
+| X     |
+|   X O |
+---------
+Ingrese coordenadas: 
+> 1 2
+---------
+| O X   |
+| X     |
+|   X O |
+---------
+Ingrese coordenadas: 
+> 1 3
+---------
+| O X O |
+| X     |
+|   X O |
+---------
+Ingrese coordenadas: 
+> 2 1
+This cell is occupied! Choose another one!
+---------
+| O X O |
+| X     |
+|   X O |
+---------
+Ingrese coordenadas: 
+> 2 2
+---------
+| O X O |
+| X X   |
+|   X O |
+---------
+X wins
+?[1;31m
+Start test 9?[0m
+---------
+| ? ? ? |
+| ? ? ? |
+| ? ? ? |
+---------
+Ingrese coordenadas: 
+> 4 3
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 3 1
+---------
+|       |
+|       |
+| X     |
+---------
+Ingrese coordenadas: 
+> 4 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 3 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 4 1
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 4 1
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 3 2
+---------
+|       |
+|       |
+| X O   |
+---------
+Ingrese coordenadas: 
+> 2 2
+---------
+|       |
+|   X   |
+| X O   |
+---------
+Ingrese coordenadas: 
+> 1 2
+---------
+|   O   |
+|   X   |
+| X O   |
+---------
+Ingrese coordenadas: 
+> 3 4
+Coordinates should be from 1 to 3!
+Ingrese coordenadas: 
+> 3 3
+---------
+|   O   |
+|   X   |
+| X O X |
+---------
+Ingrese coordenadas: 
+> 1 1
+---------
+| O O   |
+|   X   |
+| X O X |
+---------
+Ingrese coordenadas: 
+> 1 2
+This cell is occupied! Choose another one!
+---------
+| O O   |
+|   X   |
+| X O X |
+---------
+Ingrese coordenadas: 
+> 1 3
+---------
+| O O X |
+|   X   |
+| X O X |
+---------
+X wins
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
